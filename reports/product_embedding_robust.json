@@ -1,0 +1,58 @@
+{
+  "model_type": "embedding",
+  "split": "test",
+  "samples": 1164,
+  "accuracy": 0.8949999809265137,
+  "f1_macro": 0.0,
+  "f1_weighted": 0.0,
+  "ece": null,
+  "coverage_at_threshold": {
+    "0.3": 1.0,
+    "0.5": 1.0,
+    "0.7": 1.0,
+    "0.9": 0.965
+  },
+  "selective_accuracy_at_threshold": {
+    "0.3": 0.8949999809265137,
+    "0.5": 0.8949999809265137,
+    "0.7": 0.8949999809265137,
+    "0.9": 0.9119170904159546
+  },
+  "latency_ms_per_sample": 1.2115616838130108,
+  "reject_rate_at_threshold": {
+    "0.3": 0.0,
+    "0.5": 0.0,
+    "0.7": 0.0,
+    "0.9": 0.035
+  },
+  "accepted_accuracy_at_threshold": {
+    "0.3": 0.8949999809265137,
+    "0.5": 0.8949999809265137,
+    "0.7": 0.8949999809265137,
+    "0.9": 0.9119170904159546
+  },
+  "false_accept_rate_at_threshold": {
+    "0.3": 0.105,
+    "0.5": 0.105,
+    "0.7": 0.105,
+    "0.9": 0.085
+  },
+  "false_reject_rate_at_threshold": {
+    "0.3": 0.0,
+    "0.5": 0.0,
+    "0.7": 0.0,
+    "0.9": 0.015
+  },
+  "robustness": {
+    "settings": {
+      "rot15_jit0.02": {
+        "accuracy": 0.9,
+        "agreement_proxy": 0.895
+      },
+      "rot30_jit0.05": {
+        "accuracy": 0.915,
+        "agreement_proxy": 0.895
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+model:
+  type: embedding
+  d_model: 256
+  nhead: 8
+  num_layers: 4
+  dim_feedforward: 512
+  dropout: 0.15
+  embed_dim: 256
+  use_cls: true
+data:
+  splits_dir: datasets/splits
+  max_points: 128
+  use_pose: false
+  augment: true
+training:
+  seed: 42
+  pretrain_epochs: 20
+  triplet_epochs: 50
+  steps_per_epoch: 85
+  batch_size: 64
+  lr: 0.0005
+  triplet_lr: 0.0003
+  margin: 0.3
+  patience: 12
+device: auto

@@ -1,0 +1,16 @@
+model:
+  type: lstm
+  hidden_dim: 128
+  num_layers: 2
+  dropout: 0.2
+data:
+  splits_dir: datasets/splits
+  max_points: 128
+  use_pose: false
+training:
+  seed: 42
+  epochs: 30
+  batch_size: 64
+  lr: 0.001
+  patience: 8
+device: auto

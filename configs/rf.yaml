@@ -1,0 +1,10 @@
+model:
+  type: rf
+  n_estimators: 200
+data:
+  splits_dir: datasets/splits
+  max_points: 128
+  use_pose: false
+training:
+  seed: 42
+device: auto

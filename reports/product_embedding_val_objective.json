@@ -1,0 +1,54 @@
+{
+  "model_type": "embedding",
+  "split": "val",
+  "samples": 1163,
+  "accuracy": 1.0,
+  "f1_macro": 0.0,
+  "f1_weighted": 0.0,
+  "ece": null,
+  "coverage_at_threshold": {
+    "0.3": 1.0,
+    "0.5": 1.0,
+    "0.7": 1.0,
+    "0.9": 1.0
+  },
+  "selective_accuracy_at_threshold": {
+    "0.3": 1.0,
+    "0.5": 1.0,
+    "0.7": 1.0,
+    "0.9": 1.0
+  },
+  "latency_ms_per_sample": 12.808824677552039,
+  "reject_rate_at_threshold": {
+    "0.3": 0.0,
+    "0.5": 0.0,
+    "0.7": 0.0,
+    "0.9": 0.0
+  },
+  "accepted_accuracy_at_threshold": {
+    "0.3": 1.0,
+    "0.5": 1.0,
+    "0.7": 1.0,
+    "0.9": 1.0
+  },
+  "false_accept_rate_at_threshold": {
+    "0.3": 0.0,
+    "0.5": 0.0,
+    "0.7": 0.0,
+    "0.9": 0.0
+  },
+  "false_reject_rate_at_threshold": {
+    "0.3": 0.0,
+    "0.5": 0.0,
+    "0.7": 0.0,
+    "0.9": 0.0
+  },
+  "robustness": null,
+  "objective": {
+    "threshold": 0.9999998211860657,
+    "coverage": 1.0,
+    "false_accept_rate": 0.0,
+    "false_reject_rate": 0.0,
+    "accepted_accuracy": 1.0
+  }
+}

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wha-recognizer"
+version = "0.1.0"
+description = "Witch Hat Atelier sigil recognizer CLI"
+readme = "plan.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.0",
+    "pyarrow>=14.0",
+    "numpy>=1.26",
+    "scikit-learn>=1.4",
+    "xgboost>=2.0",
+    "torch>=2.2",
+    "pyyaml>=6.0",
+    "typer>=0.12",
+    "rich>=13.0",
+    "matplotlib>=3.8",
+]
+
+[project.scripts]
+wha = "wha.cli.main:app"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["wha*"]

@@ -1,0 +1,107 @@
+{
+  "model_type": "embedding",
+  "split": "test",
+  "samples": 1164,
+  "accuracy": 0.8799999952316284,
+  "f1_macro": 0.0,
+  "f1_weighted": 0.0,
+  "ece": null,
+  "coverage_at_threshold": {
+    "0.3": 1.0,
+    "0.5": 1.0,
+    "0.7": 1.0,
+    "0.9": 0.985
+  },
+  "selective_accuracy_at_threshold": {
+    "0.3": 0.8799999952316284,
+    "0.5": 0.8799999952316284,
+    "0.7": 0.8799999952316284,
+    "0.9": 0.8781725764274597
+  },
+  "latency_ms_per_sample": 1.2674283505200579,
+  "reject_rate_at_threshold": {
+    "0.3": 0.0,
+    "0.5": 0.0,
+    "0.7": 0.0,
+    "0.9": 0.015
+  },
+  "accepted_accuracy_at_threshold": {
+    "0.3": 0.8799999952316284,
+    "0.5": 0.8799999952316284,
+    "0.7": 0.8799999952316284,
+    "0.9": 0.8781725764274597
+  },
+  "false_accept_rate_at_threshold": {
+    "0.3": 0.12,
+    "0.5": 0.12,
+    "0.7": 0.12,
+    "0.9": 0.12
+  },
+  "false_reject_rate_at_threshold": {
+    "0.3": 0.0,
+    "0.5": 0.0,
+    "0.7": 0.0,
+    "0.9": 0.015
+  },
+  "robustness": {
+    "settings": {
+      "rot15_jit0.02": {
+        "accuracy": 0.875,
+        "top1_agreement": 0.955,
+        "delta_accuracy": -0.004999995231628418
+      },
+      "rot30_jit0.05": {
+        "accuracy": 0.86,
+        "top1_agreement": 0.91,
+        "delta_accuracy": -0.01999999523162843
+      },
+      "scale0.9": {
+        "accuracy": 0.865,
+        "top1_agreement": 0.93,
+        "delta_accuracy": -0.014999995231628427
+      },
+      "scale1.1": {
+        "accuracy": 0.88,
+        "top1_agreement": 0.95,
+        "delta_accuracy": 4.768371586472142e-09
+      },
+      "shear0.1": {
+        "accuracy": 0.885,
+        "top1_agreement": 0.985,
+        "delta_accuracy": 0.005000004768371591
+      },
+      "shear-0.1": {
+        "accuracy": 0.89,
+        "top1_agreement": 0.97,
+        "delta_accuracy": 0.010000004768371595
+      },
+      "drop0.15": {
+        "accuracy": 0.88,
+        "top1_agreement": 0.915,
+        "delta_accuracy": 4.768371586472142e-09
+      },
+      "drop0.30": {
+        "accuracy": 0.85,
+        "top1_agreement": 0.88,
+        "delta_accuracy": -0.02999999523162844
+      },
+      "timewarp0.2": {
+        "accuracy": 0.885,
+        "top1_agreement": 0.995,
+        "delta_accuracy": 0.005000004768371591
+      },
+      "stroke_shuffle": {
+        "accuracy": 0.88,
+        "top1_agreement": 1.0,
+        "delta_accuracy": 4.768371586472142e-09
+      }
+    }
+  },
+  "objective": {
+    "threshold": 0.949354350566864,
+    "coverage": 0.85,
+    "false_accept_rate": 0.055,
+    "false_reject_rate": 0.085,
+    "accepted_accuracy": 0.9352940917015076
+  }
+}

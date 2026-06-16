@@ -1,0 +1,65 @@
+{
+  "model_type": "embedding",
+  "split": "val",
+  "samples": 1163,
+  "accuracy": 1.0,
+  "f1_macro": 0.0,
+  "f1_weighted": 0.0,
+  "ece": null,
+  "coverage_at_threshold": {
+    "0.3": 1.0,
+    "0.5": 1.0,
+    "0.7": 1.0,
+    "0.9": 1.0
+  },
+  "selective_accuracy_at_threshold": {
+    "0.3": 1.0,
+    "0.5": 1.0,
+    "0.7": 1.0,
+    "0.9": 1.0
+  },
+  "latency_ms_per_sample": 1.7379295786699362,
+  "reject_rate_at_threshold": {
+    "0.3": 0.0,
+    "0.5": 0.0,
+    "0.7": 0.0,
+    "0.9": 0.0
+  },
+  "accepted_accuracy_at_threshold": {
+    "0.3": 1.0,
+    "0.5": 1.0,
+    "0.7": 1.0,
+    "0.9": 1.0
+  },
+  "false_accept_rate_at_threshold": {
+    "0.3": 0.0,
+    "0.5": 0.0,
+    "0.7": 0.0,
+    "0.9": 0.0
+  },
+  "false_reject_rate_at_threshold": {
+    "0.3": 0.0,
+    "0.5": 0.0,
+    "0.7": 0.0,
+    "0.9": 0.0
+  },
+  "robustness": {
+    "rejector": {
+      "type": "embedding_logreg_topk",
+      "threshold": 0.5293682217597961,
+      "coverage_id": 0.8366666666666667,
+      "ood_false_accept_rate": 0.006666666666666667
+    }
+  },
+  "objective": null,
+  "ood": {
+    "dataset": "datasets\\synthetic\\rejected.parquet",
+    "samples": 300,
+    "false_accept_rate_at_threshold": {
+      "0.3": 1.0,
+      "0.5": 1.0,
+      "0.7": 1.0,
+      "0.9": 0.9766666666666667
+    }
+  }
+}
