@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "wha-recognizer"
 version = "0.1.0"
 description = "Witch Hat Atelier sigil recognizer CLI"
-readme = "plan.md"
+readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
     "pandas>=2.0",
